@@ -55,7 +55,7 @@ pip install -r requirements.txt
 cd web_page
 ```
 
-## 5️⃣ **Run the Streamlit App****
+## 5️⃣ **Run the Streamlit App**
 
 ```bash
 streamlit run app.py  # Start the Streamlit server

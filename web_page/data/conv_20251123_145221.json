@@ -1,0 +1,172 @@
+{
+  "report_generated": "2025-11-23T14:52:21.660071",
+  "conversation_summary": {
+    "total_messages": 8,
+    "duration": "0:04:52.033344",
+    "overall_mood": "Positive",
+    "average_sentiment": 0.1750531792640686,
+    "emotional_variability": "High"
+  },
+  "sentiment_distribution": {
+    "positive": 2,
+    "negative": 1,
+    "neutral": 5
+  },
+  "key_insights": [
+    "Mostly neutral emotional tone",
+    "Significant emotional changes during conversation",
+    "Subtle emotional undertones"
+  ],
+  "messages": [
+    {
+      "user": "hello",
+      "bot": "Greetings. I am here to support you. How has your day been?",
+      "timestamp": "2025-11-23T14:50:05.708579",
+      "sentiment": {
+        "direction": "Neutral",
+        "emoji": "😐",
+        "compound_score": 0.0,
+        "confidence": 0.5090620517730713,
+        "scores": {
+          "pos": 0.0,
+          "neg": 0.0,
+          "neu": 0.5090620517730713
+        }
+      }
+    },
+    {
+      "user": "hello ",
+      "bot": "Hello! I'm here to listen. How are you feeling right now?",
+      "timestamp": "2025-11-23T14:50:07.531070",
+      "sentiment": {
+        "direction": "Neutral",
+        "emoji": "😐",
+        "compound_score": 0.0,
+        "confidence": 0.6993132829666138,
+        "scores": {
+          "pos": 0.0,
+          "neg": 0.0,
+          "neu": 0.6993132829666138
+        }
+      }
+    },
+    {
+      "user": "hello",
+      "bot": "Hello! I'm here to listen. How are you feeling right now?",
+      "timestamp": "2025-11-23T14:50:09.154521",
+      "sentiment": {
+        "direction": "Neutral",
+        "emoji": "😐",
+        "compound_score": 0.0,
+        "confidence": 0.5090620517730713,
+        "scores": {
+          "pos": 0.0,
+          "neg": 0.0,
+          "neu": 0.5090620517730713
+        }
+      }
+    },
+    {
+      "user": "hello how are you",
+      "bot": "Hey! I'm ready to help you process your emotions. Where should we start?",
+      "timestamp": "2025-11-23T14:51:30.061186",
+      "sentiment": {
+        "direction": "Neutral",
+        "emoji": "😐",
+        "compound_score": 0.0,
+        "confidence": 0.4914257526397705,
+        "scores": {
+          "pos": 0.0,
+          "neg": 0.0,
+          "neu": 0.4914257526397705
+        }
+      }
+    },
+    {
+      "user": "its a good day today",
+      "bot": "That's wonderful to hear! What made you feel this way?",
+      "timestamp": "2025-11-23T14:51:49.436694",
+      "sentiment": {
+        "direction": "Positive",
+        "emoji": "😊",
+        "compound_score": 0.9783141016960144,
+        "confidence": 0.9783141016960144,
+        "scores": {
+          "pos": 0.9783141016960144,
+          "neg": 0.0,
+          "neu": 0.0
+        }
+      }
+    },
+    {
+      "user": "i am happy. everything happen properly ",
+      "bot": "Hi there. What's on your mind today?",
+      "timestamp": "2025-11-23T14:52:04.864392",
+      "sentiment": {
+        "direction": "Positive",
+        "emoji": "😊",
+        "compound_score": 0.9823811650276184,
+        "confidence": 0.9823811650276184,
+        "scores": {
+          "pos": 0.9823811650276184,
+          "neg": 0.0,
+          "neu": 0.0
+        }
+      }
+    },
+    {
+      "user": "little bit down",
+      "bot": "I appreciate you sharing that. Could you tell me more about how this is making you feel emotionally?",
+      "timestamp": "2025-11-23T14:52:17.174482",
+      "sentiment": {
+        "direction": "Negative",
+        "emoji": "😞",
+        "compound_score": -0.560269832611084,
+        "confidence": 0.560269832611084,
+        "scores": {
+          "pos": 0.0,
+          "neg": 0.560269832611084,
+          "neu": 0.0
+        }
+      }
+    },
+    {
+      "user": "bye",
+      "bot": "Thank you for chatting! This conversation has been saved. Feel free to start a new conversation anytime. 👋",
+      "timestamp": "2025-11-23T14:52:21.659513",
+      "sentiment": {
+        "direction": "Neutral",
+        "emoji": "😐",
+        "compound_score": 0.0,
+        "confidence": 0.47380176186561584,
+        "scores": {
+          "pos": 0.0,
+          "neg": 0.0,
+          "neu": 0.47380176186561584
+        }
+      }
+    }
+  ],
+  "sentiment_trend": {
+    "trend": "stable",
+    "shifts": 1,
+    "positive_messages": 2,
+    "negative_messages": 4,
+    "neutral_messages": 7,
+    "sentiment_scores": [
+      0.0,
+      -0.6966875195503235,
+      -0.8246201872825623,
+      -0.8935430645942688,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.9783141016960144,
+      0.9823811650276184,
+      -0.560269832611084,
+      0.0
+    ]
+  }
+}
